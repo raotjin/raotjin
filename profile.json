@@ -1,0 +1,42 @@
+{
+  "login": "raotjin",
+  "seed": "#008478",
+  "scheme": "tonalSpot",
+  "motion": false,
+  "tagline": "I build local-first tools for AI coding workflows.",
+  "projects": [
+    {
+      "name": "ContextGuard",
+      "repo": "contextguard",
+      "summary": "Audit token usage and trim optional context. Demo: 413 to 54 tokens.",
+      "icon": "meters",
+      "shape": "gem",
+      "topics": [
+        "token-budget",
+        "cli"
+      ]
+    },
+    {
+      "name": "AgentSync",
+      "repo": "agentsync",
+      "summary": "One project profile for instructions, skills, and settings across three coding agents.",
+      "icon": "sync",
+      "shape": "clover",
+      "topics": [
+        "agent-config",
+        "cli"
+      ]
+    },
+    {
+      "name": "AgentHub",
+      "repo": "agenthub",
+      "summary": "Discover, pin, install, and roll back skills across Codex, Claude Code, and OpenCode.",
+      "icon": "boxes",
+      "shape": "cookie",
+      "topics": [
+        "agent-skills",
+        "cli"
+      ]
+    }
+  ]
+}
