@@ -1,7 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="raotjin. I build local-first tools for AI coding workflows." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.jpg">
+  <img src="assets/banner.webp" width="100%" alt="Two hands reach toward a rotating terminal symbol on a black background.">
 </picture>
+
+<h1><img src="assets/profile.jpg" width="64" alt="" valign="middle"> raotjin</h1>
+
+I build local-first tools for AI coding workflows.
 
 ## Selected work
 
@@ -14,4 +18,4 @@
 
 **[AgentSync](https://github.com/raotjin/agentsync)** keeps project instructions, skills, and selected settings consistent across Codex, Claude Code, and OpenCode. **[AgentHub](https://github.com/raotjin/agenthub)** handles skill discovery, pinned installs, and rollback.
 
-<sub>Static artwork generated with <a href="https://github.com/metawka/expressive-profile">Expressive Profile</a>. No stats workflow.</sub>
+<sub>Project cards generated with <a href="https://github.com/metawka/expressive-profile">Expressive Profile</a>. No stats workflow.</sub>

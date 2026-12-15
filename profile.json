@@ -1,7 +1,7 @@
 {
   "login": "raotjin",
-  "seed": "#008478",
-  "scheme": "tonalSpot",
+  "seed": "#FFFFFF",
+  "scheme": "monochrome",
   "motion": false,
   "tagline": "I build local-first tools for AI coding workflows.",
   "projects": [
